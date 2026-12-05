@@ -14,7 +14,7 @@
 [![Made with Tkinter](https://img.shields.io/badge/GUI-Tkinter-informational)](https://docs.python.org/3/library/tkinter.html)
 
 *Zero third-party libraries. Zero `pip install`. Just Python.*
-
+ 
 </div> 
 
 ---
