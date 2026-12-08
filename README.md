@@ -2,7 +2,6 @@
 
 # ⠀ Okami PyToDo
 
- 
 <p>
   <img src="./assets/banner.png/" alt="project banner" width="100%">
 </p>
